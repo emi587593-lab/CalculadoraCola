@@ -1,0 +1,10 @@
+ec\edu\espoch\javafxestructuras\Modelo\Acceso\InterfazOperacion.class
+module-info.class
+ec\edu\espoch\javafxestructuras\Modelo\Objeto\Operacion.class
+ec\edu\espoch\javafxestructuras\Controlador\modelo\ControladorOperacion.class
+ec\edu\espoch\javafxestructuras\Controlador\Interfaz\InterfazPrincipalController.class
+ec\edu\espoch\javafxestructuras\App.class
+ec\edu\espoch\javafxestructuras\Modelo\Implementacion\Operaciones.class
+ec\edu\espoch\javafxestructuras\Controlador\modelo\Historial.class
+ec\edu\espoch\javafxestructuras\Controlador\modelo\Pila.class
+ec\edu\espoch\javafxestructuras\Controlador\modelo\Cola.class

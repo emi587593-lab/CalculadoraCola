@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" styleClass="root-pane" stylesheets="@../styles/interfazprincipal.css"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ec.edu.espoch.javafxestructuras.Controlador.Interfaz.InterfazPrincipalController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Calculadora de Suma" styleClass="title-label"/>
+    <Label text="Ingresa dos números. El resultado se guarda en historial, cola y pila." styleClass="subtitle-label"/>
+
+    <HBox spacing="12.0">
+        <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+            <Label text="Primer número" styleClass="field-label"/>
+            <TextField fx:id="txtNumero1" promptText="Ej. 10" styleClass="input-field"/>
+        </VBox>
+        <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+            <Label text="Segundo número" styleClass="field-label"/>
+            <TextField fx:id="txtNumero2" promptText="Ej. 5" styleClass="input-field"/>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="10.0" alignment="CENTER_LEFT">
+        <Button text="Sumar" onAction="#calcularSuma" defaultButton="true" styleClass="btn-primary"/>
+        <Button text="Limpiar" onAction="#limpiarCampos" styleClass="btn-secondary"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label text="Resultado:" styleClass="field-label"/>
+        <Label fx:id="lblResultado" text="0.00" styleClass="result-value"/>
+    </HBox>
+
+    <Label fx:id="lblMensaje" text="" styleClass="message-info" wrapText="true"/>
+
+    <HBox spacing="12.0" VBox.vgrow="ALWAYS">
+        <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+            <Label text="Historial" styleClass="section-title"/>
+            <ListView fx:id="listHistorial" VBox.vgrow="ALWAYS" prefHeight="200.0"/>
+        </VBox>
+        <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+            <Label text="Cola (FIFO)" styleClass="section-title"/>
+            <ListView fx:id="listCola" VBox.vgrow="ALWAYS" prefHeight="200.0"/>
+        </VBox>
+        <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+            <Label text="Pila (LIFO)" styleClass="section-title"/>
+            <ListView fx:id="listPila" VBox.vgrow="ALWAYS" prefHeight="200.0"/>
+        </VBox>
+    </HBox>
+</VBox>
